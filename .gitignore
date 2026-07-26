@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*.json
+*secrets*.json
+
+# Model, checkpoint and corpus artefacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+runs/
+checkpoints/
+
+# Private research administration and submission material
+/audit/
+/output/
+/thesis/
+/learning-plan/
+/results/
+/1st run.ipynb
+/AGENTS.md
+/summary.csv
+
+# Operating-system metadata
+.DS_Store
